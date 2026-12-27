@@ -1,9 +1,9 @@
 {
   "product": "avirto-desktop",
-  "version": "1.7.1",
+  "version": "1.7.2",
   "released": "2026-12-27",
-  "asset": "Avirto-Setup-1.7.1.exe",
-  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.7.1/Avirto-Setup-1.7.1.exe",
-  "sha256": "d11e30b7732630b2a7a13d360698293bca64342d5950de966f5cdcbbcfea104d",
-  "notes": "Avirto 1.7.1 — oprava pádu při ukládání dokladu a změně typu daně, diagnostika pádů do soukromého repozitáře, kontroly ve spodním menu a návod v nabídce Nápověda."
+  "asset": "Avirto-Setup-1.7.2.exe",
+  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.7.2/Avirto-Setup-1.7.2.exe",
+  "sha256": "21ee06dd788cb77f4e6c87a561cabfcda66c6fd5b8a510e492116a588a53e6ce",
+  "notes": "Avirto 1.7.2 — celé názvy kapitol v levém poli návodu, čitelnější snímky návodu se zvětšením, automatická kontrola nové verze při spuštění a krok za krokem registrace k EET a vytvoření pokladního certifikátu v nastavení EET a v kapitole 14 návodu."
 }
