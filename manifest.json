@@ -1,0 +1,9 @@
+{
+  "product": "avirto-desktop",
+  "version": "1.6.0",
+  "released": "2026-12-27",
+  "asset": "Avirto-Setup-1.6.0.exe",
+  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.6.0/Avirto-Setup-1.6.0.exe",
+  "sha256": "f1d24e92608721ad1dda7d0bf75762273701fc38177233214aefcdf335fd78f5",
+  "notes": "Avirto 1.6.0 — instalátor do Program Files, záložka O programu a kontrola aktualizací."
+}
