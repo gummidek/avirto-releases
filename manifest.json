@@ -1,9 +1,9 @@
 {
   "product": "avirto-desktop",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "released": "2026-12-27",
-  "asset": "Avirto-Setup-1.7.0.exe",
-  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.7.0/Avirto-Setup-1.7.0.exe",
-  "sha256": "085498a0810f3ea887151a23f5d1f618da2b84ace16aaec883e1b3ad7f075026",
-  "notes": "Avirto 1.7.0 — úhrady v podvojném účetnictví včetně částečných plateb, peněžní deník, rozdělení řádku výpisu, upomínky, přijaté zálohy a ZDD, příkazy k úhradě, sklad z přijaté faktury a inventura, kurzové rozdíly, platby kartou jako pohledávka, jednodušší spodní menu, zjednodušené účetnictví, kontrola zařazení do DPH a KH a doplnění účtu protistrany z výpisu ABO. Nápisy na úvodní obrazovce jsou česky: od začátku roku."
+  "asset": "Avirto-Setup-1.7.1.exe",
+  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.7.1/Avirto-Setup-1.7.1.exe",
+  "sha256": "d11e30b7732630b2a7a13d360698293bca64342d5950de966f5cdcbbcfea104d",
+  "notes": "Avirto 1.7.1 — oprava pádu při ukládání dokladu a změně typu daně, diagnostika pádů do soukromého repozitáře, kontroly ve spodním menu a návod v nabídce Nápověda."
 }
