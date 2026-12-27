@@ -1,9 +1,9 @@
 {
   "product": "avirto-desktop",
-  "version": "1.6.4",
+  "version": "1.7.0",
   "released": "2026-12-27",
-  "asset": "Avirto-Setup-1.6.4.exe",
-  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.6.4/Avirto-Setup-1.6.4.exe",
-  "sha256": "dbe757a4ec641d0cf46294716c5983d442f72a707772578b33809512bfed8e0c",
-  "notes": "Avirto 1.6.4 — legislativní úpravy pro roky 2026 a 2027, napojení na EET 2.0 včetně certifikátu, fronty a platby kartou při osobním kontaktu, upozornění když se tržba do EET neodešle, odpočet do dalšího pokusu a auditní záznam."
+  "asset": "Avirto-Setup-1.7.0.exe",
+  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.7.0/Avirto-Setup-1.7.0.exe",
+  "sha256": "085498a0810f3ea887151a23f5d1f618da2b84ace16aaec883e1b3ad7f075026",
+  "notes": "Avirto 1.7.0 — úhrady v podvojném účetnictví včetně částečných plateb, peněžní deník, rozdělení řádku výpisu, upomínky, přijaté zálohy a ZDD, příkazy k úhradě, sklad z přijaté faktury a inventura, kurzové rozdíly, platby kartou jako pohledávka, jednodušší spodní menu, zjednodušené účetnictví, kontrola zařazení do DPH a KH a doplnění účtu protistrany z výpisu ABO. Nápisy na úvodní obrazovce jsou česky: od začátku roku."
 }
