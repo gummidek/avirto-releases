@@ -1,9 +1,9 @@
 {
   "product": "avirto-desktop",
-  "version": "1.6.0",
+  "version": "1.6.4",
   "released": "2026-12-27",
-  "asset": "Avirto-Setup-1.6.0.exe",
-  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.6.0/Avirto-Setup-1.6.0.exe",
-  "sha256": "f1d24e92608721ad1dda7d0bf75762273701fc38177233214aefcdf335fd78f5",
-  "notes": "Avirto 1.6.0 — instalátor do Program Files, záložka O programu a kontrola aktualizací."
+  "asset": "Avirto-Setup-1.6.4.exe",
+  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.6.4/Avirto-Setup-1.6.4.exe",
+  "sha256": "dbe757a4ec641d0cf46294716c5983d442f72a707772578b33809512bfed8e0c",
+  "notes": "Avirto 1.6.4 — legislativní úpravy pro roky 2026 a 2027, napojení na EET 2.0 včetně certifikátu, fronty a platby kartou při osobním kontaktu, upozornění když se tržba do EET neodešle, odpočet do dalšího pokusu a auditní záznam."
 }
