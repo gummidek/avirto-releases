@@ -1,9 +1,9 @@
 {
   "product": "avirto-desktop",
-  "version": "1.9.7.1",
+  "version": "1.9.7.2",
   "released": "2027-01-01",
-  "asset": "Avirto-Setup-1.9.7.1.exe",
-  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.9.7.1/Avirto-Setup-1.9.7.1.exe",
-  "sha256": "813955b752ce627ae86925e4ad7b676dfe12dff87e2a53847e64543d0b5c80e8",
-  "notes": "Avirto 1.9.7.1 â€” rychlejĹˇĂ­ pĹ™epĂ­nĂˇnĂ­ zĂˇloĹľek pĹ™i velkĂ©m mnoĹľstvĂ­ dat, volba roku na Ăšvodu, filtr v KontrolĂˇch, vĂ­cestrĂˇnkovĂ˝ nĂˇhled a tisk nabĂ­dek, dĹŻvody nedostupnĂ˝ch poloĹľek nabĂ­dky a O programu jako dialogovĂ© okno."
+  "asset": "Avirto-Setup-1.9.7.2.exe",
+  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.9.7.2/Avirto-Setup-1.9.7.2.exe",
+  "sha256": "14f48dbc1494c5e8d8c60f4d7e9c986df8a3c42d83572ace3d6fda1ad7a66c51",
+  "notes": "Avirto 1.9.7.2 â€” oprava pĂˇdu pĹ™i startu ve verzi 1.9.7.1."
 }
