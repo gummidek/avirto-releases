@@ -1,9 +1,9 @@
 {
   "product": "avirto-desktop",
-  "version": "1.9.7.2",
+  "version": "1.9.8",
   "released": "2027-01-01",
-  "asset": "Avirto-Setup-1.9.7.2.exe",
-  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.9.7.2/Avirto-Setup-1.9.7.2.exe",
-  "sha256": "14f48dbc1494c5e8d8c60f4d7e9c986df8a3c42d83572ace3d6fda1ad7a66c51",
-  "notes": "Avirto 1.9.7.2 â€” oprava pĂˇdu pĹ™i startu ve verzi 1.9.7.1."
+  "asset": "Avirto-Setup-1.9.8.exe",
+  "url": "https://github.com/gummidek/avirto-releases/releases/download/v1.9.8/Avirto-Setup-1.9.8.exe",
+  "sha256": "0d01bff73e9d067f411fc3915e79df4826392ec100ed5aa6c5b9c83469a316d6",
+  "notes": "Avirto 1.9.8 — instalátor do Program Files, záložka O programu a kontrola aktualizací."
 }
